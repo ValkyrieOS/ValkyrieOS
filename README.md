@@ -1,5 +1,7 @@
 <h1 align="center">Hi 👋, I'm Valkyrie</h1>
-<h3 align="center">A passionate frontend developer from Spain</h3>
+<h3 align="center">A passionate FullStack Developer from Spain</h3>
+
+<p> I'm an active developer in WinRust Project </p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
